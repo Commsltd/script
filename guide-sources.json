@@ -1,0 +1,175 @@
+[
+  {
+    "source": "koryofront",
+    "channels": 5,
+    "programmes": 376,
+    "ok": true
+  },
+  {
+    "source": "business_schwab",
+    "channels": 1,
+    "programmes": 1,
+    "ok": true
+  },
+  {
+    "source": "spain_pluto",
+    "channels": 160,
+    "programmes": 3910,
+    "ok": true
+  },
+  {
+    "source": "spain_samsung",
+    "channels": 192,
+    "programmes": 12960,
+    "ok": true
+  },
+  {
+    "source": "tdt_spain",
+    "channels": 189,
+    "programmes": 11305,
+    "ok": true
+  },
+  {
+    "source": "samsung_us",
+    "channels": 810,
+    "programmes": 52989,
+    "ok": true
+  },
+  {
+    "source": "news_cbn",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "source": "news_in",
+    "channels": 1044,
+    "programmes": 139839,
+    "ok": true
+  },
+  {
+    "source": "news_in4",
+    "channels": 557,
+    "programmes": 19898,
+    "ok": true
+  },
+  {
+    "source": "news_kr",
+    "channels": 261,
+    "programmes": 23739,
+    "ok": true
+  },
+  {
+    "source": "news_sg",
+    "channels": 165,
+    "programmes": 15228,
+    "ok": true
+  },
+  {
+    "source": "news_za",
+    "channels": 146,
+    "programmes": 15175,
+    "ok": true
+  },
+  {
+    "source": "news_ng",
+    "channels": 130,
+    "programmes": 11381,
+    "ok": true
+  },
+  {
+    "source": "news_il",
+    "channels": 119,
+    "programmes": 9654,
+    "ok": true
+  },
+  {
+    "source": "news_aje",
+    "channels": 2,
+    "programmes": 148,
+    "ok": true
+  },
+  {
+    "source": "rakuten",
+    "channels": 1623,
+    "programmes": 188521,
+    "ok": true
+  },
+  {
+    "source": "au",
+    "channels": 345,
+    "programmes": 55512,
+    "ok": true
+  },
+  {
+    "source": "ca",
+    "channels": 696,
+    "programmes": 67463,
+    "ok": true
+  },
+  {
+    "source": "ie",
+    "channels": 175,
+    "programmes": 17469,
+    "ok": true
+  },
+  {
+    "source": "nz",
+    "channels": 115,
+    "programmes": 10319,
+    "ok": true
+  },
+  {
+    "source": "us",
+    "channels": 793,
+    "programmes": 82199,
+    "ok": true
+  },
+  {
+    "source": "jm",
+    "channels": 25,
+    "programmes": 2533,
+    "ok": true
+  },
+  {
+    "source": "nz_mjh",
+    "channels": 43,
+    "programmes": 10044,
+    "ok": true
+  },
+  {
+    "source": "pluto_us",
+    "channels": 457,
+    "programmes": 9315,
+    "ok": true
+  },
+  {
+    "source": "openepg",
+    "channels": 793,
+    "programmes": 37681,
+    "ok": true
+  },
+  {
+    "source": "uk1",
+    "channels": 487,
+    "programmes": 41464,
+    "ok": true
+  },
+  {
+    "source": "epgpw",
+    "channels": 744,
+    "programmes": 51377,
+    "ok": true
+  },
+  {
+    "source": "pluto",
+    "channels": 182,
+    "programmes": 4225,
+    "ok": true
+  },
+  {
+    "source": "samsung",
+    "channels": 282,
+    "programmes": 20006,
+    "ok": true
+  }
+]
